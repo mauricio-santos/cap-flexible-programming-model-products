@@ -6,7 +6,7 @@
     xmlns:macros="sap.fe.macros"
 >
 
-    <uxap:ObjectPageLayout id="idObjectPageLayout" showFooter="true">
+    <uxap:ObjectPageLayout id="idObjectPageLayout" showFooter="{= !${IsActiveEntity} }">
 
 		<uxap:headerTitle>
 			<uxap:ObjectPageDynamicHeaderTitle id="idObjectPageDynamicHeaderTitle">
@@ -25,6 +25,7 @@
 						text="{i18n>edit}" 
 						tooltip="{i18n>edit}" 
 						width="4rem" 
+						visible="{= ${IsActiveEntity} }"
 						press="onEditButtonPress"
 					/>
 
