@@ -6,10 +6,39 @@
     xmlns:macros="sap.fe.macros"
 >
 
-    <uxap:ObjectPageLayout id="idObjectPageLayout">
+    <uxap:ObjectPageLayout id="idObjectPageLayout" showFooter="true">
 
 		<uxap:headerTitle>
-			<uxap:ObjectPageHeader id="idObjectPageHeader" objectTitle="{i18n>DetailsTitle}" objectSubtitle="{ID}" />
+			<uxap:ObjectPageDynamicHeaderTitle id="idObjectPageDynamicHeaderTitle">
+				<uxap:expandedHeading>
+					<Title id="idProductNameTitle" text="{productName}"/>
+				</uxap:expandedHeading>
+
+				<uxap:expandedContent>
+					<Text id="idProductText" text="{product}" />
+				</uxap:expandedContent>
+
+				<uxap:actions>
+					<Button id="idEditButton" 
+						class="sapUiSmallMarginEnd"
+						type="Emphasized" 
+						text="{i18n>edit}" 
+						tooltip="{i18n>edit}" 
+						width="4rem" 
+						press="onEditButtonPress"
+					/>
+
+					<Button id="idDeleteButton"
+						class="sapUiSmallMarginEnd"
+						text="{i18n>delete}" 
+						tooltip="{i18n>delete}" 
+						width="4rem" 
+						press="onDeleteButtonPress"
+					/>
+
+				</uxap:actions>
+				
+			</uxap:ObjectPageDynamicHeaderTitle>
 		</uxap:headerTitle>
 		
 		<uxap:sections>
@@ -25,6 +54,29 @@
 			</uxap:ObjectPageSection>
 
 		</uxap:sections>
+
+		<uxap:footer>
+			<Toolbar id="idFooterToolbar">
+				<ToolbarSpacer id="idToolbarSpacer"/>
+				<content>
+					<Button id="idSaveButton"
+						class="sapUiSmallMarginEnd"
+						type="Emphasized"
+						text="{i18n>save}" 
+						tooltip="{i18n>save}" 
+						width="4rem" 
+						press="onSaveButtonPress"
+					/>
+
+					<Button id="idCancelButton"
+						text="{i18n>cancel}" 
+						tooltip="{i18n>cancel}" 
+						width="4rem" 
+						press="onCancelButtonPress"
+					/>
+				</content>
+			</Toolbar>
+		</uxap:footer>
 		
 	</uxap:ObjectPageLayout>
 
