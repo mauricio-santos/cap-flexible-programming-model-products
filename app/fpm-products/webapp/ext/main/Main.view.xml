@@ -26,7 +26,7 @@
         </f:header>
 
         <f:content>
-            <macros:Table id="idMainTable" metaPath="@com.sap.vocabularies.UI.v1.LineItem" filterBar="idMainFilterBar">
+            <macros:Table id="idMainTable" metaPath="@com.sap.vocabularies.UI.v1.LineItem" filterBar="idMainFilterBar" readOnly="true">
                 <macros:actions>
                     <table:Action id="idCreateProductAction" key="createAction" text="{i18n>create}" press="onCreateActionPress"/>
                 </macros:actions>
