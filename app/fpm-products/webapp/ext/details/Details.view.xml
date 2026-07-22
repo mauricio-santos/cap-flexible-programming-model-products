@@ -6,5 +6,26 @@
     xmlns:macros="sap.fe.macros"
 >
 
+    <uxap:ObjectPageLayout id="idObjectPageLayout">
+
+		<uxap:headerTitle>
+			<uxap:ObjectPageHeader id="idObjectPageHeader" objectTitle="{i18n>DetailsTitle}" objectSubtitle="{ID}" />
+		</uxap:headerTitle>
+		
+		<uxap:sections>
+
+			<uxap:ObjectPageSection id="idObjectPageSection" title="{i18n>GeneralInformation}">
+
+				<uxap:subSections>
+					<uxap:ObjectPageSubSection id="idGeneralInformationObjectPageSubSection">
+						<macros:Form id="idGeneralInfoForm" metaPath="@com.sap.vocabularies.UI.v1.FieldGroup#GeneratedGroup" />
+					</uxap:ObjectPageSubSection>
+				</uxap:subSections>
+
+			</uxap:ObjectPageSection>
+
+		</uxap:sections>
+		
+	</uxap:ObjectPageLayout>
 
 </mvc:View>
