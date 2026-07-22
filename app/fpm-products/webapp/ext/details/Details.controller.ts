@@ -52,4 +52,8 @@ export default class Details extends Controller {
     public onSaveButtonPress(): Promise<void> {
         return this.getEditFlow().saveDocument(this.getContext());
     }
+
+    public onEditButtonPress(): Promise<Context | void> {
+        return this.getEditFlow().editDocument(this.getContext());
+    }
 }
