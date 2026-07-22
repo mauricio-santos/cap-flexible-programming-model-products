@@ -98,7 +98,7 @@
             "settings": {
               "navigation": {},
               "contextPath": "/ProductSet",
-              "viewName": "santos.fpmproducts.ext.view.Main"
+              "viewName": "santos.fpmproducts.ext.main.Main"
             }
           }
         }
