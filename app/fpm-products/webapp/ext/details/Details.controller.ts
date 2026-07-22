@@ -56,4 +56,8 @@ export default class Details extends Controller {
     public onEditButtonPress(): Promise<Context | void> {
         return this.getEditFlow().editDocument(this.getContext());
     }
+
+    public onDeleteButtonPress(): Promise<void> {
+        return this.getEditFlow().deleteDocument(this.getContext());
+    }
 }
