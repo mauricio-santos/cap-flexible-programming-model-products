@@ -1,4 +1,5 @@
 import Controller from "sap/fe/core/PageController";
+import Context from "sap/ui/model/odata/v4/Context";
 
 /**
  * @namespace santos.fpmproducts.ext.details
@@ -39,4 +40,16 @@ export default class Details extends Controller {
     // public onExit(): void {
     //
     //  }
+
+    private getContext(): Context {
+        return this.getView()?.getBindingContext() as Context;
+    }
+
+    private getEditFlow() {
+        return this.getExtensionAPI().getEditFlow();
+    }
+
+    public onSaveButtonPress(): Promise<void> {
+        return this.getEditFlow().saveDocument(this.getContext());
+    }
 }
