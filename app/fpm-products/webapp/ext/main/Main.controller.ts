@@ -3,6 +3,7 @@ import Table from "sap/fe/macros/Table";
 import ODataModel from "sap/ui/model/odata/v4/ODataModel";
 import Filter from "sap/ui/model/Filter";
 import FilterOperator from "sap/ui/model/FilterOperator";
+import JSONModel from "sap/ui/model/json/JSONModel";
 
 /**
  * @namespace santos.fpmproducts.ext.main

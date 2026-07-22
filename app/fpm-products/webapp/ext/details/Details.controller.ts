@@ -60,4 +60,19 @@ export default class Details extends Controller {
     public onDeleteButtonPress(): Promise<void> {
         return this.getEditFlow().deleteDocument(this.getContext());
     }
+
+    public async onCancelButtonPress(event: Event): Promise<void> {
+        const context = this.getContext();
+        const isNewDraft = context.getProperty("HasActiveEntity") === false;
+
+        if (isNewDraft) {
+            await context.delete();
+            this.getExtensionAPI().getRouting().navigateToRoute("ProductSetMain");
+            return;
+        }
+
+        await this.getEditFlow().cancelDocument(context, {
+            skipDiscardPopover: true
+        });
+    }
 }
