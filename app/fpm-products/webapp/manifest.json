@@ -117,11 +117,12 @@
         "ProductSetObjectPage": {
           "type": "Component",
           "id": "ProductSetObjectPage",
-          "name": "sap.fe.templates.ObjectPage",
+          "name": "sap.fe.core.fpm",
           "options": {
             "settings": {
               "navigation": {},
-              "contextPath": "/ProductSet"
+              "contextPath": "/ProductSet",
+              "viewName": "santos.fpmproducts.ext.details.Details"
             }
           }
         }

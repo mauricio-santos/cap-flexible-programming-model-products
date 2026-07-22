@@ -1,0 +1,10 @@
+<mvc:View controllerName="santos.fpmproducts.ext.details.Details"
+    xmlns="sap.m"
+    xmlns:uxap="sap.uxap"
+    xmlns:core="sap.ui.core"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:macros="sap.fe.macros"
+>
+
+
+</mvc:View>
